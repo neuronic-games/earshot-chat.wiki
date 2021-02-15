@@ -8,7 +8,7 @@ Welcome to the earshot-chat wiki!
 * Move avatar to different zones, with transition animation
 * Generate a URL that can be used to invite someone
 * Hear voice of avatars in the same zone, and see visual indicator
-  > Normal zone - equal volume for everyone in the zone
-  > Proximity zone - volume based on the distance between the two avatars
+  * Normal zone - equal volume for everyone in the zone
+  * Proximity zone - volume based on the distance between the two avatars
 
 
