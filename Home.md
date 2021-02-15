@@ -12,7 +12,7 @@ Welcome to the earshot-chat wiki!
   * Proximity zone - volume based on the distance between the two avatars
 * Integrate DoozyUI for transitions
 
-![](https://www.dropbox.com/s/220msr7vf34kz5j/whoo-screen_Sample1.png?dl=1) Ok
+Here ![](https://www.dropbox.com/s/220msr7vf34kz5j/whoo-screen_Sample1.png?dl=1) Ok
 Test
 
 
